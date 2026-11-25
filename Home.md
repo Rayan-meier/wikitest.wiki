@@ -26,6 +26,8 @@ Hier ist mein HTML-Code aus dem Gist:
 
 ![Lamborghini SVJ](https://gist.githubusercontent.com/Rayan-meier/b573eba39ca1d9991a019068ebc2f8fc/raw/lambo.svg)
 
+Das Bild zeigt einen gelben Lamborghini Aventador SVJ.
+
 Bildquelle: Wikimedia Commons (CC0).
 
 [Mein GitHub Gist](https://gist.github.com/Rayan-meier/b573eba39ca1d9991a019068ebc2f8fc)
