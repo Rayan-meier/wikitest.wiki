@@ -1,8 +1,5 @@
 # Mein erstes GitHub Wiki
 
-Dieses Wiki ist Teil meines ZLI-Auftrags.
-Hier zeige ich meinen HTML-Code und ein Bild eines Lamborghini Aventador SVJ.
-
 ## Beispielcode
 
 Hier ist mein HTML-Code aus dem Gist:
